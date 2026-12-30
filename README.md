@@ -35,7 +35,7 @@ py konversi_suhu.py
 
 Dikembangkan oleh **Ardi**
 
-- :email: **Email:** [hardipuji19@email.com](mailto:hardipuji19@email.com)
+- :email: **Email:** [ardipuji.dev@email.com](mailto:ardipuji.dev@email.com)
 - :link: **GitHub:** [@ardipuji](https://github.com/ardipuji)
 
 ---
